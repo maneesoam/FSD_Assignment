@@ -1,0 +1,7 @@
+{
+  "name": "http-static-custom-header-server",
+  "version": "1.0.0",
+  "description": "Node built-in HTTP server with text, HTML and JSON routes",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" }
+}
