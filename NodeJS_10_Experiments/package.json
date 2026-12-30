@@ -1,0 +1,21 @@
+{
+  "name": "nodejs-lab-10-experiments",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "exp1": "node Experiment_01/events.js",
+    "exp2": "node Experiment_02/file-crud.js",
+    "exp3": "node Experiment_03/http-server.js",
+    "exp4": "node Experiment_04/graphql-server.js",
+    "exp5": "node Experiment_05/routes-server.js",
+    "exp6": "node Experiment_06/server.js",
+    "exp9": "node Experiment_09/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.10.1",
+    "mongodb": "^6.12.0"
+  }
+}
